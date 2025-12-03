@@ -3,7 +3,7 @@ import { HydratedDocument } from "mongoose";
 
 export type PostModel = HydratedDocument<Post>
 
-@Schema()
+@Schema({ versionKey: false })
 export class Post {
     @Prop()
     title: string;
