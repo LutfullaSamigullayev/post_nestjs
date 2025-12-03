@@ -4,7 +4,7 @@ import { UserRole } from "src/common/constants/role";
 
 export type AuthModel = HydratedDocument<Auth>
 
-@Schema()
+@Schema({ versionKey: false })
 export class Auth {
   @Prop()
   username: string;
